@@ -1,0 +1,5 @@
+train: //home/darby/Desktop/Turtle_Detection/archive/dataset/train
+val: /home/darby/Desktop/Turtle_Detection/archive/dataset/val
+
+nc: 1
+names: ['head']
